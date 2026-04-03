@@ -1,0 +1,45 @@
+{
+  "navigation": {
+    "services": "Servicios",
+    "benefits": "Beneficios",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title1": "Transforma tu",
+    "title2": "Identidad Digital",
+    "subtitle": "Decide alcanzar nuevos niveles con CSM Web. Sitios web premium que proyectan autoridad y aseguran conversión total.",
+    "cta": "Impulsar tu presencia"
+  },
+  "services": {
+    "title": "Nuestros Servicios",
+    "design": {
+      "title": "Diseño UX/UI Premium",
+      "desc": "Interfaces elegantes y modernas que cautivan al usuario y brindan una experiencia memorable."
+    },
+    "seo": {
+      "title": "SEO Vanguardista",
+      "desc": "Posicionamiento experto en Google para garantizar visibilidad destacada en los motores de búsqueda."
+    },
+    "performance": {
+      "title": "Velocidad Absoluta",
+      "desc": "Sitios web rápidos y eficientes que retienen a tus clientes y escalan tu propuesta de valor."
+    }
+  },
+  "benefits": {
+    "title": "La Excelencia Técnica",
+    "b1": "100% Responsivo y Adaptable",
+    "b2": "Arquitectura Moderna (No Estática)",
+    "b3": "Optimización Funcional Integral"
+  },
+  "contact": {
+    "title": "El Momento es Ahora",
+    "subtitle": "Déjanos tus datos y comencemos a construir tu presencia digital hoy mismo.",
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "message": "Tu Consulta",
+    "submit": "Enviar Consulta"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados. CSM Web."
+  }
+}
