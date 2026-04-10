@@ -10,6 +10,8 @@ export default function Services({ dict }: { dict: any }) {
     show: { opacity: 1, y: 0, transition: { type: "spring" as const, stiffness: 90, damping: 20 } }
   };
 
+  const uxTerms = ["Wireframing", "User Journey", "Prototyping", "Design Systems", "A/B Testing", "Interaction", "User Research"];
+
   return (
     <section id="services" className="relative w-full bg-[#f9fafb] text-zinc-950 py-32 px-4 md:px-12 rounded-t-[3rem] -mt-10 z-20 shadow-[0_-20px_50px_rgba(0,0,0,0.5)]">
       <div className="max-w-[1400px] mx-auto">
@@ -54,9 +56,9 @@ export default function Services({ dict }: { dict: any }) {
                  transition={{ ease: "linear", duration: 15, repeat: Infinity }}
                  className="flex gap-4 min-w-max"
                >
-                 {[...Array(6)].map((_, i) => (
+                 {[...uxTerms, ...uxTerms].map((term, i) => (
                    <div key={i} className="px-6 py-3 rounded-xl bg-white border border-slate-200 text-xs font-semibold uppercase tracking-wider text-zinc-400">
-                     Architecture
+                     {term}
                    </div>
                  ))}
                </motion.div>
@@ -81,23 +83,7 @@ export default function Services({ dict }: { dict: any }) {
             </div>
           </motion.div>
 
-          {/* Full Width Benefits Row */}
-          <motion.div variants={cardVariants} className="md:col-span-12 bg-zinc-950 text-white border border-zinc-900 rounded-[2.5rem] p-10 md:p-14 shadow-[0_20px_60px_-10px_rgba(0,0,0,0.2)] mt-6">
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-12 items-center">
-              <div className="md:col-span-1">
-                <h3 className="text-3xl font-bold tracking-tight text-white mb-2">{dict.benefits.title}</h3>
-                <div className="w-12 h-1 bg-emerald-500 rounded-full" />
-              </div>
-              <div className="md:col-span-3 grid grid-cols-1 sm:grid-cols-3 gap-8">
-                {[dict.benefits.b1, dict.benefits.b2, dict.benefits.b3].map((benefit, i) => (
-                  <div key={i} className="flex gap-4 items-start">
-                    <CheckCircle weight="fill" className="w-6 h-6 text-emerald-400 shrink-0 mt-0.5" />
-                    <p className="text-zinc-400 font-medium">{benefit}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </motion.div>
+
 
         </motion.div>
       </div>

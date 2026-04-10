@@ -47,9 +47,10 @@ export default function Navbar({ dict, lang }: { dict: any, lang: Locale }) {
         </Link>
 
         <ul className="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
-          <li><a href="#services" className="hover:text-white transition-colors">{dict.navigation.services}</a></li>
-          <li><a href="#benefits" className="hover:text-white transition-colors">{dict.navigation.benefits}</a></li>
-          <li><a href="#contact" className="hover:text-white transition-colors">{dict.navigation.contact}</a></li>
+          <li><Link href={`/${lang}#services`} className="hover:text-white transition-colors">{dict.navigation.services}</Link></li>
+          <li><Link href={`/${lang}#benefits`} className="hover:text-white transition-colors">{dict.navigation.benefits}</Link></li>
+          <li><Link href={`/${lang}#contact`} className="hover:text-white transition-colors">{dict.navigation.contact}</Link></li>
+          <li><Link href={`/${lang}/privacy`} className="hover:text-white transition-colors">{dict.footer.privacy}</Link></li>
         </ul>
 
         <div className="flex items-center gap-2">
@@ -68,9 +69,9 @@ export default function Navbar({ dict, lang }: { dict: any, lang: Locale }) {
               </Link>
             ))}
           </div>
-          <a href="#contact" className="md:hidden px-4 py-2 bg-white text-black text-sm font-semibold rounded-full">
+          <Link href={`/${lang}#contact`} className="md:hidden px-4 py-2 bg-white text-black text-sm font-semibold rounded-full">
             {dict.navigation.contact}
-          </a>
+          </Link>
         </div>
       </motion.nav>
     </div>

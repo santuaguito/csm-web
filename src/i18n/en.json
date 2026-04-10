@@ -40,6 +40,12 @@
     "submit": "Send Inquiry"
   },
   "footer": {
-    "rights": "All rights reserved. CSM Web."
+    "rights": "All rights reserved. CSM Web.",
+    "privacy": "Privacy Policy",
+    "privacycontent": {
+      "title": "Privacy Policy",
+      "p1": "At CSM Web, we respect your privacy. This application does not collect, store, or share personal data with third parties beyond what is strictly necessary for its operation or voluntarily sent via WhatsApp.",
+      "p2": "If you have any questions regarding our data handling, you can contact us at any time."
+    }
   }
 }

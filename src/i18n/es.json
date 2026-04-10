@@ -40,6 +40,12 @@
     "submit": "Enviar Consulta"
   },
   "footer": {
-    "rights": "Todos los derechos reservados. CSM Web."
+    "rights": "Todos los derechos reservados. CSM Web.",
+    "privacy": "Política de Privacidad",
+    "privacycontent": {
+      "title": "Política de Privacidad",
+      "p1": "En CSM Web respetamos tu privacidad. Esta aplicación no recopila, almacena ni comparte datos personales con terceros más allá de los estrictamente necesarios para su funcionamiento o de los enviados voluntariamente a través de WhatsApp.",
+      "p2": "Si tienes preguntas sobre nuestros manejos de datos, puedes contactarnos en cualquier momento."
+    }
   }
 }

@@ -32,7 +32,7 @@ export default async function RootLayout({
         <Navbar dict={dict} lang={lang as Locale} />
         {children}
         <FloatingWhatsApp />
-        <Footer dict={dict} />
+        <Footer dict={dict} lang={lang as Locale} />
       </body>
     </html>
   );

@@ -1,4 +1,6 @@
-export default function Footer({ dict }: { dict: any }) {
+import Link from 'next/link';
+
+export default function Footer({ dict, lang }: { dict: any, lang: string }) {
   return (
     <footer className="w-full bg-zinc-950 border-t border-white/5 py-12 px-6">
       <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
@@ -10,9 +12,14 @@ export default function Footer({ dict }: { dict: any }) {
             CSM<span className="text-zinc-500 font-light ml-1">Web</span>
           </span>
         </div>
-        <p className="text-sm font-medium text-zinc-500 hover:text-zinc-400 transition-colors">
-          &copy; {new Date().getFullYear()} {dict.footer.rights}
-        </p>
+        <div className="flex flex-col md:flex-row items-center gap-6 text-sm font-medium text-zinc-500">
+          <Link href={`/${lang}/privacy`} className="hover:text-white transition-colors">
+            {dict.footer.privacy}
+          </Link>
+          <p className="cursor-default hover:text-zinc-400 transition-colors">
+            &copy; {new Date().getFullYear()} {dict.footer.rights}
+          </p>
+        </div>
       </div>
     </footer>
   );

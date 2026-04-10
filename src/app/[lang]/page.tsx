@@ -2,6 +2,7 @@ import { getDictionary } from '../../i18n/get-dictionary';
 import { Locale } from '../../i18n/config';
 import Hero from '../../components/Hero';
 import Services from '../../components/Services';
+import Benefits from '../../components/Benefits';
 import ContactForm from '../../components/ContactForm';
 
 export default async function Home({
@@ -16,6 +17,7 @@ export default async function Home({
     <main>
       <Hero dict={dict} />
       <Services dict={dict} />
+      <Benefits dict={dict} />
       <ContactForm dict={dict} />
     </main>
   );
