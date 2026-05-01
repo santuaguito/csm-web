@@ -1,6 +1,7 @@
 {
   "navigation": {
     "services": "Servicios",
+    "works": "Proyectos",
     "benefits": "Beneficios",
     "contact": "Contacto"
   },
@@ -12,6 +13,7 @@
   },
   "services": {
     "title": "Nuestros Servicios",
+    "subtitle": "Reemplazamos resultados genéricos con arquitectura basada en métricas, rendimiento acelerado por hardware y pureza estructural.",
     "design": {
       "title": "Diseño UX/UI Premium",
       "desc": "Interfaces elegantes y modernas que cautivan al usuario y brindan una experiencia memorable."
@@ -24,6 +26,10 @@
       "title": "Velocidad Absoluta",
       "desc": "Sitios web rápidos y eficientes que retienen a tus clientes y escalan tu propuesta de valor."
     }
+  },
+  "works": {
+    "title": "Trabajos Destacados",
+    "subtitle": "Casos de éxito y plataformas de alto rendimiento desarrolladas para marcas que exigen excelencia."
   },
   "benefits": {
     "title": "La Excelencia Técnica",

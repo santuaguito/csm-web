@@ -26,7 +26,7 @@ export default function Services({ dict }: { dict: any }) {
           </h2>
           <div className="flex flex-col justify-end">
              <p className="text-zinc-500 text-lg md:text-xl max-w-md">
-               We replace generic outputs with metric-based architecture, hardware accelerated performance, and structural purity.
+               {dict.services.subtitle}
              </p>
           </div>
         </motion.div>

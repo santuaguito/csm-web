@@ -1,6 +1,7 @@
 {
   "navigation": {
     "services": "Services",
+    "works": "Works",
     "benefits": "Benefits",
     "contact": "Contact"
   },
@@ -12,6 +13,7 @@
   },
   "services": {
     "title": "Our Services",
+    "subtitle": "We replace generic outputs with metric-based architecture, hardware accelerated performance, and structural purity.",
     "design": {
       "title": "Premium UX/UI Design",
       "desc": "Elegant and modern interfaces that captivate users and provide a memorable experience."
@@ -24,6 +26,10 @@
       "title": "Absolute Speed",
       "desc": "Fast and efficient websites that retain your customers and scale your value proposition."
     }
+  },
+  "works": {
+    "title": "Featured Works",
+    "subtitle": "Success stories and high-performance platforms developed for brands demanding excellence."
   },
   "benefits": {
     "title": "Technical Excellence",

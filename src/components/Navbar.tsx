@@ -48,9 +48,9 @@ export default function Navbar({ dict, lang }: { dict: any, lang: Locale }) {
 
         <ul className="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
           <li><Link href={`/${lang}#services`} className="hover:text-white transition-colors">{dict.navigation.services}</Link></li>
+          <li><Link href={`/${lang}#works`} className="hover:text-white transition-colors">{dict.navigation.works}</Link></li>
           <li><Link href={`/${lang}#benefits`} className="hover:text-white transition-colors">{dict.navigation.benefits}</Link></li>
           <li><Link href={`/${lang}#contact`} className="hover:text-white transition-colors">{dict.navigation.contact}</Link></li>
-          <li><Link href={`/${lang}/privacy`} className="hover:text-white transition-colors">{dict.footer.privacy}</Link></li>
         </ul>
 
         <div className="flex items-center gap-2">
